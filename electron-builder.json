@@ -1,0 +1,21 @@
+{
+  "appId": "com.taiwan.warrant-screener",
+  "productName": "台股權證量化篩選系統",
+  "directories": {
+    "output": "dist-electron"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*"
+  ],
+  "win": {
+    "target": "nsis",
+    "requestedExecutionLevel": "asInvoker"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "installerLanguages": ["zh_TW", "en_US"],
+    "language": "2052"
+  }
+}
